@@ -1,6 +1,6 @@
 cask "heartbeat-pics-capture" do
-  version "0.3.0"
-  sha256 "6121bf94f341d79c7975efc93ad697317b657c06cf9b085a0058a12f88d6ec0b"
+  version "0.3.1"
+  sha256 "7e793bdf51e9932055516225dd28895ed9274133d6b546b3cc83b874cbf56c31"
 
   url "https://cdn.heartbeat.pics/apps/heartbeat-pics-capture_#{version}_aarch64.dmg"
   name "Heartbeat Pics Capture"
